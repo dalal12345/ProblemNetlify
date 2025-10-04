@@ -1,0 +1,28 @@
+<!-- 
+  About page in views subfolder
+  Location: NestedFolder/views/about.html
+  Access on Netlify: yoursite.netlify.app/views/about.html
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Page</title>
+    <!-- ../ means go UP one folder to reach NestedFolder, then find optional.css -->
+    <link rel="stylesheet" href="../optional.css">
+    <!-- ../ goes up, then into style folder -->
+    <link rel="stylesheet" href="../style/main.css">
+</head>
+<body>
+    <h1>About Page</h1>
+    <p>Notice the CSS links use ../ to go UP to parent folder!</p>
+        <!-- Links using ../ to go back to parent directory -->
+    <a href="../index.html">Back to Home (using ../)</a>
+    <br><br>
+    
+    <a href="./sub_view/contact.html">Go to Contact Page (using ./)</a>
+    <br><br>
+    
+    <a href="sub_view/contact.html">Go to Contact Page (without ./)</a>
+    <br><br>
+</body>
+</html>

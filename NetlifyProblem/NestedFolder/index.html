@@ -1,0 +1,30 @@
+<!-- 
+  This is the ROOT index.html file - Netlify shows THIS file by default
+  Location: NestedFolder/index.html
+  Access on Netlify: yoursite.netlify.app/ (shows this automatically!)
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page - Learning Paths</title>
+    <!-- ./ means SAME folder as this file -->
+    <link rel="stylesheet" href="./optional.css">
+    <!-- ./ can access style folder, then main.css inside it -->
+    <link rel="stylesheet" href="./style/main.css">
+</head>
+<body>
+    <h1>Welcome! This is index.html</h1>
+    <p>Netlify automatically shows this file when you visit your site!</p>
+    
+    <!-- Links to demonstrate ./ and ../ navigation -->
+    <a href="./views/about.html">Go to About Page (using ./)</a>
+    <br><br>
+    
+    <a href="views/about.html">Go to About Page (without ./)</a>
+    <br><br>
+    
+    <a href="./views/sub_view/contact.html">Go to Contact Page (nested folder)</a>
+    <br><br>    <!-- Script from subfolder -->
+    <script src="./scripts/main.js"></script>
+</body>
+</html>

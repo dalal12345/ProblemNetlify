@@ -1,0 +1,9 @@
+/* 
+  Main CSS file inside style subfolder
+  Location: NestedFolder/style/main.css
+  Linked from index.html using: ./style/main.css
+*/
+h1 {
+    color: blue;
+    text-align: center;
+}

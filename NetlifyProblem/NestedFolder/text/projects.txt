@@ -1,0 +1,5 @@
+Text file in text subfolder
+Location: NestedFolder/text/projects.txt
+Access on Netlify: yoursite.netlify.app/text/projects.txt
+
+This is a simple text file to demonstrate folder structure!

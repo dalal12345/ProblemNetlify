@@ -1,0 +1,9 @@
+/* 
+  Optional CSS file in the SAME folder as index.html
+  Location: NestedFolder/optional.css
+  Linked using: ./optional.css (dot means current folder)
+*/
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
